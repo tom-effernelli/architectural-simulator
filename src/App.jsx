@@ -288,11 +288,6 @@ export default function MaterialArchitect() {
             </div>
 
           </div>
-          
-          {/* Floor Label */}
-          <div className="h-12 bg-white border-t border-gray-200 flex items-center justify-center text-xs text-gray-400 italic">
-             Horizontal Section (Top View)
-          </div>
         </section>
 
         {/* --- COL 3 : ANALYSIS --- */}
@@ -355,6 +350,13 @@ export default function MaterialArchitect() {
           </div>
         </aside>
       </main>
+
+      {/* Footer */}
+      <footer className="h-10 border-t border-gray-200 bg-white flex items-center justify-center px-6 z-50 shadow-sm">
+        <p className="text-xs text-gray-500">
+          Created by Benjamin Le Fustec, Alessandro Malaguzzi & Tom Effernelli for the ATHENS week at ETSAM
+        </p>
+      </footer>
     </div>
   );
 }
